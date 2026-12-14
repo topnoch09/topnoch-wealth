@@ -21,59 +21,59 @@ import { CheckoutButton } from "@/components/ProductCheckout";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Fundability assessments, business structure setup, funding strategy, and 1-on-1 consultations. No matter where you are, we have a solution.",
+    "Business readiness reviews, business structure coaching, capital readiness education, and 1-on-1 strategy sessions.",
 };
 
 const services = [
   {
     id: "readiness",
-    title: "Fundability Assessment",
+    title: "Business Readiness Review",
     subtitle: "Know where you stand",
     description:
-      "Lenders look at more than one number. We review your full profile and business setup against what lenders check, so you apply when you're ready.",
+      "We review your business setup, records, and financial habits, then give you a clear action plan for what to strengthen next.",
     icon: Shield,
     features: [
-      "Lender-readiness review",
-      "Funding eligibility analysis",
+      "Business setup review",
+      "Financial readiness check",
       "Gap analysis and action plan",
-      "Application timing strategy",
-      "Ongoing readiness check-ins",
+      "Goal-setting and timeline",
+      "Ongoing progress check-ins",
     ],
-    cta: "Get the Fundability Guide",
+    cta: "Get the Guides",
     href: "#products",
   },
   {
     id: "structure",
-    title: "Business Structure Setup",
+    title: "Business Structure Coaching",
     subtitle: "Build the right foundation",
     description:
-      "Banks won't fund what they can't verify. We walk you through setting up the proper business structure that lenders actually look for.",
+      "A credible business starts with the right setup. We walk you through building the structure every serious business needs.",
     icon: Building2,
     features: [
       "LLC formation guidance",
       "EIN registration walkthrough",
       "Business bank account setup",
-      "Business credit file establishment",
-      "Compliance and documentation",
+      "Business records & bookkeeping basics",
+      "Compliance basics",
     ],
-    cta: "Get the Business Structure Blueprint",
+    cta: "Get the Business Blueprint",
     href: "#products",
   },
   {
-    id: "funding",
-    title: "Funding Strategy & Acquisition",
-    subtitle: "Get the capital you deserve",
+    id: "capital",
+    title: "Capital Readiness Coaching",
+    subtitle: "Understand your options",
     description:
-      "Once your structure and profile are solid, we connect you with the right funding sources — no predatory lending, no guesswork.",
+      "Learn how business capital works before you need it — the main options, what each one requires, and how to prepare your business with confidence.",
     icon: TrendingUp,
     features: [
-      "Personalized funding roadmap",
-      "Lender matching based on your profile",
-      "Application preparation & positioning",
-      "SBA loan guidance",
-      "Business line of credit strategies",
+      "Personalized capital education plan",
+      "Overview of financing options by business stage",
+      "Document and record preparation",
+      "SBA program education",
+      "Cash-flow and debt-management habits",
     ],
-    cta: "Book a Strategy Call",
+    cta: "Book a Strategy Session",
     href: "/strategy",
   },
 ];
@@ -81,9 +81,9 @@ const services = [
 const products = [
   {
     title: "The Fundability Reset",
-    subtitle: "How to Fix Personal Credit to Unlock Business Capital",
+    subtitle: "Personal Financial Habits That Strengthen Your Business",
     description:
-      "Step-by-step system to clean up your personal credit, remove derogatory marks, and position yourself to qualify for real business funding.",
+      "A step-by-step guide to understanding your personal financial profile, building better money habits, and preparing your business for its next stage.",
     price: "$27",
     value: "$47",
     icon: Shield,
@@ -91,9 +91,9 @@ const products = [
   },
   {
     title: "The Fundable Business Blueprint",
-    subtitle: "How to Access $50K to $250K in Funding Without Traditional Banks",
+    subtitle: "How to Build a Business Structure That Lasts",
     description:
-      "Complete guide to forming your LLC, building business credit, and creating the structure lenders look for before they approve funding.",
+      "A complete guide to forming your LLC, setting up proper business banking and records, and building the foundation a credible business needs.",
     price: "$27",
     value: "$47",
     icon: Building2,
@@ -113,11 +113,10 @@ export default function ServicesPage() {
             </p>
             <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-6">
               Everything You Need to{" "}
-              <span className="text-gradient-gold">Get Funded</span>
+              <span className="text-gradient-gold">Build the Right Way</span>
             </h1>
             <p className="text-lg text-white/70 leading-relaxed">
-              From business setup to capital acquisition — no matter where you
-              are on your journey, we have a proven path forward.
+              From business setup to long-term wealth — no matter where you are on your journey, we have a proven path forward.
             </p>
           </div>
         </div>
@@ -175,7 +174,7 @@ export default function ServicesPage() {
                 <div style={isEven ? { direction: "ltr" } : undefined}>
                   {service.id === "readiness" && <CreditIllustration />}
                   {service.id === "structure" && <StructureIllustration />}
-                  {service.id === "funding" && <FundingIllustration />}
+                  {service.id === "capital" && <FundingIllustration />}
                 </div>
               </div>
             );
@@ -194,7 +193,7 @@ export default function ServicesPage() {
               Guides & Blueprints
             </h2>
             <p className="text-muted text-lg">
-              Self-paced resources to start building your fundability today.
+              Self-paced resources to start building your business foundation today.
             </p>
           </div>
 
@@ -247,8 +246,7 @@ export default function ServicesPage() {
                 The Complete Bundle
               </h3>
               <p className="text-muted">
-                Get both guides and save. Everything you need from business
-                setup to business funding — in one package.
+                Get both guides and save. Everything you need from business setup to business growth — in one package.
               </p>
               <div className="flex items-center gap-3 mt-2">
                 <span className="text-2xl font-bold text-dark">$47</span>
@@ -278,7 +276,7 @@ export default function ServicesPage() {
             Prefer 1-on-1 Guidance?
           </h2>
           <p className="text-white/70 text-lg mb-8 max-w-2xl mx-auto">
-            Book a free 30-minute strategy call with Maurice. We&apos;ll assess
+            Book a free 30-minute strategy session with Maurice. We&apos;ll assess
             your situation, identify your gaps, and build a personalized
             action plan.
           </p>
@@ -286,7 +284,7 @@ export default function ServicesPage() {
             href="/strategy"
             className="inline-flex items-center gap-2 gradient-gold text-royal-dark font-bold px-10 py-4 rounded-xl text-lg transition-all hover:shadow-lg hover:shadow-gold/30 hover:scale-[1.02] active:scale-[0.98]"
           >
-            Book Free Strategy Call <ArrowRight size={20} />
+            Book Free Strategy Session <ArrowRight size={20} />
           </Link>
         </div>
       </section>
