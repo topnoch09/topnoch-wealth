@@ -4,9 +4,9 @@ import { Shield, Clock, Zap } from "lucide-react";
 import AssessmentEmbed from "@/components/AssessmentEmbed";
 
 export const metadata: Metadata = {
-  title: "Free Fundability Assessment",
+  title: "Free Business Readiness Assessment",
   description:
-    "Find out exactly why you keep getting denied for funding. Take the 2-minute Fundability Assessment and get a personalized roadmap to capital in 90 days.",
+    "Take the free 2-minute Business Readiness Assessment and get a personalized action plan for your business.",
 };
 
 export default function FundabilityPage() {
@@ -30,14 +30,13 @@ export default function FundabilityPage() {
           </div>
 
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-5">
-            Find Out Exactly Why You Keep{" "}
-            <span className="text-gradient-gold">Getting Denied</span>{" "}
-            for Funding
+            Find Out Exactly Where{" "}
+            <span className="text-gradient-gold">Your Business</span>{" "}
+            Stands
           </h1>
 
           <p className="text-lg md:text-xl text-white/70 leading-relaxed max-w-2xl mx-auto">
-            Take the Fundability Assessment and get a personalized roadmap to
-            capital in 90 days — no credit check, no commitment.
+            Take the Business Readiness Assessment and get a personalized action plan for your business — no commitment.
           </p>
         </div>
 
@@ -54,7 +53,7 @@ export default function FundabilityPage() {
         <div className="flex flex-wrap items-center justify-center gap-8 mt-12">
           <div className="flex items-center gap-2 text-white/40">
             <Shield size={16} />
-            <span className="text-sm">No credit check required</span>
+            <span className="text-sm">No commitment required</span>
           </div>
           <div className="flex items-center gap-2 text-white/40">
             <Clock size={16} />
