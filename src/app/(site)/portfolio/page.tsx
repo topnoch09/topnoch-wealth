@@ -1,41 +1,24 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, TrendingUp, Award, Users } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import VideoTestimonials from "@/components/VideoTestimonials";
 
 export const metadata: Metadata = {
   title: "Portfolio",
   description:
-    "See the results our clients have achieved with Topnoch Enterprises' framework. Real numbers, real transformations.",
+    "Client stories from Topnoch Enterprises' Structure → Capital → Wealth coaching framework.",
 };
-
-const stats = [
-  { label: "Entrepreneurs Helped", value: "150+", icon: Users },
-  { label: "Capital Acquired", value: "$2M+", icon: TrendingUp },
-  { label: "Success Rate", value: "94%", icon: Award },
-];
 
 const caseStudies = [
   {
-    title: "Zero Structure to Fully Fundable",
+    title: "From Sole Proprietor to Structured Business",
     category: "Business Structure",
     description:
-      "A service business owner operating as a sole proprietor with no business credit. We helped them form their LLC, establish business credit, and position for SBA funding — all within 90 days.",
+      "A service business owner operating as a sole proprietor with no formal structure. We coached them through forming their LLC, registering an EIN, and setting up proper business banking and records — all within 90 days.",
     metrics: [
       "LLC + EIN established",
-      "Business credit file built",
+      "Business banking & records set up",
       "90-day turnaround",
-    ],
-  },
-  {
-    title: "Breaking the Predatory Lending Cycle",
-    category: "Financial Strategy",
-    description:
-      "An e-commerce owner trapped in merchant cash advances at 40%+ APR. We restructured their debt, rebuilt their business setup, and transitioned them to a traditional business loan at 8% — saving thousands annually.",
-    metrics: [
-      "40% → 8% interest rate",
-      "Thousands saved annually",
-      "Debt restructured",
     ],
   },
 ];
@@ -55,36 +38,11 @@ export default function PortfolioPage() {
               <span className="text-gradient-gold">Framework Works</span>
             </h1>
             <p className="text-lg text-white/70 leading-relaxed">
-              Real client transformations. Real numbers. Here&apos;s what
+              Real client stories. Here&apos;s what
               happens when entrepreneurs follow the Structure → Capital →
               Wealth framework.
             </p>
           </div>
-        </div>
-      </section>
-
-      {/* Stats */}
-      <section className="py-16 bg-white border-b border-border">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
-            {stats.map((stat) => {
-              const Icon = stat.icon;
-              return (
-                <div key={stat.label} className="text-center">
-                  <div className="w-12 h-12 gradient-gold rounded-xl flex items-center justify-center mx-auto mb-3">
-                    <Icon size={22} className="text-royal-dark" />
-                  </div>
-                  <p className="text-3xl font-bold text-dark mb-1">
-                    {stat.value}
-                  </p>
-                  <p className="text-muted text-sm">{stat.label}</p>
-                </div>
-              );
-            })}
-          </div>
-          <p className="text-center text-muted/50 text-xs mt-8">
-            Results based on clients who completed the full program.
-          </p>
         </div>
       </section>
 
@@ -98,8 +56,8 @@ export default function PortfolioPage() {
               Client Transformations
             </h2>
             <p className="text-muted text-lg">
-              Every journey is different. Here are some of the results
-              our clients have achieved.
+              Every journey is different. Here is one example of the
+              coaching process in action.
             </p>
           </div>
 
@@ -141,7 +99,7 @@ export default function PortfolioPage() {
             Ready to Be Our Next Success Story?
           </h2>
           <p className="text-white/70 text-lg mb-8">
-            Take the free Fundability Assessment and see where you stand.
+            Take the free Business Readiness Assessment and see where you stand.
           </p>
           <Link
             href="/assessment"
