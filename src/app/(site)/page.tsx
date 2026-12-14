@@ -19,7 +19,7 @@ const framework = [
     step: "01",
     title: "Structure",
     description:
-      "Build the right foundation — LLC, EIN, business bank account, and business credit profile. Without structure, lenders won't even look at you.",
+      "Build the right foundation — LLC, EIN, business bank account, and clean records. Structure is what makes a business credible.",
     icon: Shield,
     color: "bg-royal-light/15 text-royal-light border-royal-light/25",
   },
@@ -27,7 +27,7 @@ const framework = [
     step: "02",
     title: "Capital",
     description:
-      "Once your structure is solid, we connect you with the right funding — business lines of credit, SBA loans, and capital that doesn't require predatory terms.",
+      "Learn how business capital works — the options, what each one requires, and how to prepare — so you make informed decisions instead of desperate ones.",
     icon: TrendingUp,
     color: "bg-gold/15 text-gold border-gold/25",
   },
@@ -35,7 +35,7 @@ const framework = [
     step: "03",
     title: "Wealth",
     description:
-      "Capital alone doesn't build wealth. We teach you how to leverage, invest, and compound — turning your funding into lasting generational wealth.",
+      "Money alone doesn't build wealth. We teach you how to manage, invest, and compound — so your business builds lasting generational wealth.",
     icon: Crown,
     color: "bg-green-500/15 text-green-400 border-green-500/25",
   },
@@ -45,28 +45,28 @@ const framework = [
 
 const services = [
   {
-    title: "Fundability Assessment",
+    title: "Business Readiness Review",
     description:
-      "Find out where you stand before you apply. We review your profile and business setup against what lenders look for, then map your next steps.",
+      "Find out where your business stands. We review your business setup and financial habits, then map your next steps.",
     icon: Shield,
     href: "/services#readiness",
   },
   {
-    title: "Business Structure Setup",
+    title: "Business Structure Coaching",
     description:
-      "LLC formation, EIN registration, business bank accounts, and everything you need to look legitimate to lenders.",
+      "Step-by-step guidance on LLC formation, EIN registration, business bank accounts, and the records a credible business needs.",
     icon: BookOpen,
     href: "/services#structure",
   },
   {
-    title: "Funding Strategy",
+    title: "Capital Readiness Coaching",
     description:
-      "Personalized funding roadmap with direct lender introductions. We match you with the right capital for your business stage.",
+      "A personalized education plan on business capital — what options exist, what each requires, and how to prepare at every stage.",
     icon: TrendingUp,
-    href: "/services#funding",
+    href: "/services#capital",
   },
   {
-    title: "1-on-1 Consultation",
+    title: "1-on-1 Strategy Session",
     description:
       "30-minute strategy call to assess your situation, identify gaps, and create an action plan tailored to your goals.",
     icon: Calendar,
@@ -98,7 +98,7 @@ const testimonials = [
     title: "Service Business Owner",
     photo: "/testimonials/client-6.jpg",
     quote:
-      "Maurice doesn't just tell you what to do — he teaches you why. I now understand how funding works and can navigate the system on my own. That's the real value.",
+      "Maurice doesn't just tell you what to do — he teaches you why. I now understand how the system works and can navigate it on my own. That's the real value.",
     rating: 5,
   },
 ];
@@ -128,12 +128,11 @@ export default function HomePage() {
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
               Stop Guessing.{" "}
-              <span className="text-gradient-gold">Start Getting Funded.</span>
+              <span className="text-gradient-gold">Start Building.</span>
             </h1>
 
             <p className="text-lg md:text-xl text-white/70 leading-relaxed mb-8 max-w-2xl">
-              We help entrepreneurs become fundable, acquire real capital, and
-              build lasting wealth — without predatory lending or guesswork.
+              Business coaching and education that helps entrepreneurs build the right structure, make smarter money decisions, and create lasting wealth.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -141,7 +140,7 @@ export default function HomePage() {
                 href="/strategy#book"
                 className="inline-flex items-center justify-center gap-2 gradient-gold text-royal-dark font-bold px-8 py-4 rounded-xl text-lg transition-all hover:shadow-lg hover:shadow-gold/30 hover:scale-[1.02] active:scale-[0.98]"
               >
-                Book a Free Strategy Call
+                Book a Free Strategy Session
                 <ArrowRight size={20} />
               </Link>
               <Link
@@ -160,7 +159,7 @@ export default function HomePage() {
               </div>
               <div className="flex items-center gap-2">
                 <Shield size={16} />
-                <span>No Predatory Lending</span>
+                <span>Education First</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 size={16} />
@@ -179,11 +178,10 @@ export default function HomePage() {
               A Word From Maurice
             </p>
             <h2 className="text-3xl md:text-4xl font-bold text-dark mb-4">
-              Watch How We Help You Get Funded
+              Watch How We Help You Grow
             </h2>
             <p className="text-muted text-lg">
-              60 seconds with Maurice — what we do, who we help, and how we get
-              you to capital the right way.
+              60 seconds with Maurice — what we do, who we help, and how we coach you to build the right way.
             </p>
           </div>
 
@@ -216,8 +214,7 @@ export default function HomePage() {
               Three Steps to Real Wealth
             </h2>
             <p className="text-muted text-lg">
-              Most entrepreneurs skip straight to chasing capital and end up in
-              predatory debt. We do it the right way.
+              Most entrepreneurs skip the foundation and pay for it later. We teach it in the right order.
             </p>
           </div>
 
@@ -259,8 +256,7 @@ export default function HomePage() {
             Not Sure Where You Stand?
           </h2>
           <p className="text-white/70 text-lg mb-8 max-w-2xl mx-auto">
-            Book a free 30-minute strategy call. We'll look at your profile
-            together and map your path to capital.
+            Book a free 30-minute strategy session. We&apos;ll look at your business together and map your next steps.
           </p>
           <Link
             href="/strategy#book"
@@ -386,15 +382,10 @@ export default function HomePage() {
                 Maurice L. Coleman
               </h2>
               <p className="text-white/70 text-lg leading-relaxed mb-6">
-                Entrepreneur, financial strategist, and founder of Topnoch
-                Enterprises. Maurice has helped countless entrepreneurs navigate
-                the complex world of business funding and build real,
-                sustainable wealth.
+                Entrepreneur, business coach, and founder of Topnoch Enterprises. Maurice coaches entrepreneurs on building a solid business foundation and creating real, sustainable wealth.
               </p>
               <p className="text-white/70 leading-relaxed mb-8">
-                His mission is simple: give entrepreneurs the knowledge and
-                tools they need to become fundable, access capital, and build
-                generational wealth — the right way.
+                His mission is simple: give entrepreneurs the knowledge and tools they need to build credible businesses and generational wealth — the right way.
               </p>
               <Link
                 href="/about"
@@ -422,11 +413,10 @@ export default function HomePage() {
       <section className="py-20 bg-white">
         <div className="max-w-3xl mx-auto px-6 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-dark mb-4">
-            Ready to Find Out If You&apos;re Fundable?
+            Ready to Build Your Business the Right Way?
           </h2>
           <p className="text-muted text-lg mb-8">
-            Book a free 30-minute strategy call. No credit check. No commitment.
-            Just clarity.
+            Book a free 30-minute strategy session. No commitment. Just clarity.
           </p>
           <Link
             href="/strategy#book"
