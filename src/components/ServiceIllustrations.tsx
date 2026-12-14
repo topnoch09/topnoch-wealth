@@ -45,7 +45,7 @@ export function CreditIllustration() {
             A+
           </text>
           <text x="0" y="-4" textAnchor="middle" fill="#C9A84C" fontSize="9" fontWeight="600" fontFamily="system-ui">
-            FUNDABLE
+            READY
           </text>
         </g>
 
@@ -117,7 +117,7 @@ export function StructureIllustration() {
         {/* Middle row */}
         <rect x="120" y="95" width="75" height="48" rx="6" fill="#0F2847" stroke="white" strokeWidth="0.5" opacity="0.7" />
         <text x="157" y="115" textAnchor="middle" fill="white" fontSize="7" fontWeight="600" fontFamily="system-ui">BUSINESS</text>
-        <text x="157" y="127" textAnchor="middle" fill="white" fontSize="6" opacity="0.5" fontFamily="system-ui">Credit File</text>
+        <text x="157" y="127" textAnchor="middle" fill="white" fontSize="6" opacity="0.5" fontFamily="system-ui">Records</text>
 
         <rect x="203" y="95" width="75" height="48" rx="6" fill="#0F2847" stroke="white" strokeWidth="0.5" opacity="0.7" />
         <text x="240" y="115" textAnchor="middle" fill="white" fontSize="7" fontWeight="600" fontFamily="system-ui">COMPLIANCE</text>
@@ -125,7 +125,7 @@ export function StructureIllustration() {
 
         {/* Top block — crown */}
         <rect x="162" y="40" width="75" height="48" rx="6" fill="url(#topBlock)" stroke="#C9A84C" strokeWidth="1.5" />
-        <text x="199" y="60" textAnchor="middle" fill="white" fontSize="8" fontWeight="700" fontFamily="system-ui">FUNDABLE</text>
+        <text x="199" y="60" textAnchor="middle" fill="white" fontSize="8" fontWeight="700" fontFamily="system-ui">CREDIBLE</text>
         <text x="199" y="73" textAnchor="middle" fill="#C9A84C" fontSize="7" fontWeight="600" fontFamily="system-ui">BUSINESS</text>
 
         {/* Connecting lines */}
@@ -254,7 +254,7 @@ export function FundingIllustration() {
         <g transform="translate(20, 80)">
           <rect x="28" y="0" width="22" height="140" rx="4" fill="white" opacity="0.05" />
           <rect x="28" y="30" width="22" height="110" rx="4" fill="url(#barGrad)" opacity="0.7" />
-          <text x="39" y="155" textAnchor="middle" fill="white" fontSize="6" opacity="0.4" fontFamily="system-ui">LOC</text>
+          <text x="39" y="155" textAnchor="middle" fill="white" fontSize="6" opacity="0.4" fontFamily="system-ui">Cash</text>
         </g>
 
         {/* Trophy / success icon top-right */}

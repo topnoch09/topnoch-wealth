@@ -23,15 +23,15 @@ export const metadata: Metadata = {
     default: "Topnoch Enterprises LLC — Structure. Capital. Wealth.",
   },
   description:
-    "We help entrepreneurs become fundable, acquire capital, and build wealth — without predatory lending or guesswork.",
+    "Business coaching and education for entrepreneurs — business structure, financial readiness, and wealth-building strategy with Maurice L. Coleman.",
   keywords: [
-    "business funding",
+    "business coaching",
     "financial literacy",
     "entrepreneur coaching",
-    "fundability",
-    "business credit",
+    "business structure",
+    "small business education",
     "wealth building",
-    "capital acquisition",
+    "SCW Method",
   ],
   authors: [{ name: "Maurice L. Coleman" }],
   creator: "Topnoch Enterprises LLC",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Topnoch Enterprises LLC — Structure. Capital. Wealth.",
     description:
-      "We help entrepreneurs become fundable, acquire capital, and build wealth — without predatory lending or guesswork.",
+      "Business coaching and education for entrepreneurs — business structure, financial readiness, and wealth-building strategy with Maurice L. Coleman.",
     type: "website",
     locale: "en_US",
     siteName: "Topnoch Enterprises LLC",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Topnoch Enterprises LLC — Structure. Capital. Wealth.",
     description:
-      "We help entrepreneurs become fundable, acquire capital, and build wealth.",
+      "Business coaching and education for entrepreneurs — structure, strategy, and wealth building.",
     images: [OG_IMAGE],
   },
   robots: {

@@ -176,8 +176,8 @@ export default function ContactPage() {
                         <option value="consultation">
                           Book a Consultation
                         </option>
-                        <option value="credit">Fundability Review</option>
-                        <option value="funding">Funding Strategy</option>
+                        <option value="readiness">Business Readiness Review</option>
+                        <option value="capital">Capital Readiness Coaching</option>
                         <option value="products">Digital Products</option>
                         <option value="other">Other</option>
                       </select>

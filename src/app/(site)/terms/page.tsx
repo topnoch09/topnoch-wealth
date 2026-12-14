@@ -40,9 +40,7 @@ export default function TermsOfServicePage() {
                 2. Services Description
               </h2>
               <p>
-                Topnoch Enterprises LLC provides financial education,
-                fundability assessments, business structure consulting,
-                funding strategy services, and digital educational products.
+                Topnoch Enterprises LLC provides business coaching, financial education, business readiness reviews, business structure consulting, and digital educational products.
                 Our services are educational in nature and do not constitute
                 financial, legal, or tax advice. We are not a licensed
                 financial advisor, attorney, or CPA.
