@@ -62,27 +62,27 @@ const testimonials = [
     title: "Entrepreneur",
     photo: "/testimonials/client-1.jpg",
     quote:
-      "Topnoch Enterprises showed me exactly what I was doing wrong. Within 6 months, I went from getting denied everywhere to a $50K business line of credit. Maurice's framework just makes sense.",
+      "Topnoch Enterprises showed me exactly what I was doing wrong. Maurice's framework just makes sense.",
     rating: 5,
-    highlight: "$50K business credit line",
+    highlight: "A framework that makes sense",
   },
   {
     name: "Tamara J.",
     title: "Small Business Owner",
     photo: "/testimonials/client-2.jpg",
     quote:
-      "I had no idea my business structure was holding me back. After following their Blueprint, I qualified for funding I didn't even know existed. Game changer.",
+      "I had no idea my business structure was holding me back. After following their Blueprint, everything got clearer. Game changer.",
     rating: 5,
-    highlight: "Qualified for new funding",
+    highlight: "Business structure game changer",
   },
   {
     name: "Patrick S.",
     title: "Startup Founder",
     photo: "/testimonials/client-3.jpg",
     quote:
-      "The Fundability Assessment alone was worth it. It showed me my blind spots and gave me a clear path forward. No one else breaks it down like this.",
+      "The assessment alone was worth it. It showed me my blind spots and gave me a clear path forward. No one else breaks it down like this.",
     rating: 5,
-    highlight: "Clear path to funding",
+    highlight: "Clear path forward",
   },
   {
     name: "Tyrone M.",
@@ -98,7 +98,7 @@ const testimonials = [
     title: "Service Business Owner",
     photo: "/testimonials/client-6.jpg",
     quote:
-      "Maurice doesn't just tell you what to do — he teaches you why. I now understand how funding works and can navigate the system on my own. That's the real value.",
+      "Maurice doesn't just tell you what to do — he teaches you why. I now understand how the system works and can navigate it on my own. That's the real value.",
     rating: 5,
     highlight: "Financial independence",
   },
@@ -183,7 +183,7 @@ export default function TestimonialsPage() {
             Ready to Write Your Success Story?
           </h2>
           <p className="text-white/70 text-lg mb-8">
-            Take the free Fundability Assessment and start your journey
+            Take the free Business Readiness Assessment and start your journey
             today.
           </p>
           <Link
