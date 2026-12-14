@@ -15,9 +15,9 @@ const quickLinks = [
 ];
 
 const serviceLinks = [
-  { label: "Fundability Assessment", href: "/assessment" },
+  { label: "Business Readiness Assessment", href: "/assessment" },
   { label: "Business Structure", href: "/services#structure" },
-  { label: "Funding Strategy", href: "/services#funding" },
+  { label: "Capital Readiness Coaching", href: "/services#capital" },
 ];
 
 const socialLinks = [
@@ -35,7 +35,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h3 className="text-2xl font-bold text-royal-dark">
-              Ready to Get Funded?
+              Ready to Build the Right Way?
             </h3>
             <p className="text-royal-dark/80 mt-1">
               Book a free 30-minute strategy call and get a clear plan to
@@ -70,8 +70,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-white/60 text-sm leading-relaxed mt-4">
-              Helping entrepreneurs become fundable, acquire capital, and build
-              wealth — without predatory lending or guesswork.
+              Business coaching and education that helps entrepreneurs build credible businesses and lasting wealth.
             </p>
             <div className="flex gap-3 mt-6">
               {socialLinks.map((social) => (
@@ -144,7 +143,7 @@ export default function Footer() {
                   href="/assessment"
                   className="hover:text-gold transition-colors"
                 >
-                  Free Fundability Assessment
+                  Free Business Readiness Assessment
                 </Link>
               </li>
             </ul>
