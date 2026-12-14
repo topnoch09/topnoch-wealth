@@ -45,7 +45,7 @@ export function CreditIllustration() {
             A+
           </text>
           <text x="0" y="-4" textAnchor="middle" fill="#C9A84C" fontSize="9" fontWeight="600" fontFamily="system-ui">
-            FUNDABLE
+            READY
           </text>
         </g>
 
